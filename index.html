@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ANS yes plz</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: white;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    .box {
+      background: pink;
+      padding: 20px;
+      display: inline-block;
+      border-radius: 8px;
+    }
+
+    .box img {
+      width: 200px;
+    }
+
+    .text {
+      margin-top: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      color: hotpink;
+    }
+
+    .buttons {
+      margin-top: 15px;
+    }
+
+    .btn {
+      border: none;
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+      transition: all 0.2s ease;
+    }
+
+    .no {
+      background: deepskyblue;
+    }
+
+    .yes {
+      background: deeppink;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box">
+      <img src="https://i.scdn.co/image/ab67616d00001e02f4c5afabc5a0df7f05994ce3" alt="sakna❤️">
+    </div>
+    <div class="text">sl nh ot </div>
+    <div class="buttons">
+      <button class="btn no" id="noBtn">No</button>
+      <button class="btn yes" id="yesBtn">Yes</button>
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+
+    // If click No → make Yes button bigger
+    noBtn.addEventListener("click", () => {
+      let currentSize = parseInt(window.getComputedStyle(yesBtn).fontSize);
+      yesBtn.style.fontSize = (currentSize + 5) + "px";
+      yesBtn.style.padding = "15px 30px";
+    });
+
+    // If click Yes → go to new page
+    yesBtn.addEventListener("click", () => {
+      window.location.href = "hearts.html"; // new page with hearts
+    });
+  </script>
+</body>
+</html>
